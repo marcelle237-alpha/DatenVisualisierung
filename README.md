@@ -2,7 +2,7 @@
 
 Ein interaktives Dashboard zur Visualisierung der Gold-, Silber- und Bronzemedaillen europäischer Länder bei den Olympischen Sommerspielen von 1996 bis 2024. Die Daten werden auf einer interaktiven Europakarte sowie in Tabellen und Kennzahlen-Übersichten dargestellt.
 
-🔗 **[Live-Demo ansehen](#)** 
+🔗 **[Live-Demo ansehen](#)** https://marcelle237-alpha.github.io/DatenVisualisierung/
 
 
 ## Funktionen
@@ -40,7 +40,7 @@ Ein interaktives Dashboard zur Visualisierung der Gold-, Silber- und Bronzemedai
 
 1. Repository klonen oder herunterladen:
    ```bash
-   git clone https://github.com/<dein-benutzername>/<dein-repo>.git
+   git clone https://github.com/marcelle237-alpha/DatenVisuallisierung.git
    ```
 2. `index.html` in einem lokalen Server öffnen (z. B. mit der VS-Code-Erweiterung *Live Server*), da D3.js beim direkten Öffnen der Datei (`file://`) unter Umständen keine Daten laden kann:
    ```bash
